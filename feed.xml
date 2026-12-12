@@ -6,7 +6,7 @@
     <atom:link href="https://devopsinterviewcloud.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real DevOps and cloud interview scenarios, broken down the way a senior engineer would answer them. Kubernetes, AWS, Terraform, CI/CD, observability and incident response, with the trade-offs interviewers actually probe for. More prep material at devopsinterview.cloud.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:31:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:04:06 +0000</lastBuildDate>
     <itunes:author>DevOpsInterview.Cloud</itunes:author>
     <itunes:owner>
       <itunes:name>DevOpsInterview.Cloud</itunes:name>
@@ -148,7 +148,10 @@ One more nuance worth mentioning if the interviewer pushes further: audit log en
 
 So to recap. EKS gives you five control plane log types, but audit and authenticator are the ones that answer compliance and security questions, while controller manager and scheduler are for operational debugging. CloudTrail covers the AWS-level EKS API, not Kubernetes API calls inside the cluster, so don't confuse the two in an interview answer. Enable logging through cluster config, set a sane retention period to control cost, and use CloudWatch Logs Insights queries filtering on verb, object reference resource, and username to trace exactly who did what. Then move from reactive investigation to proactive alerting with metric filters on sensitive verb and resource combinations, especially around secrets, role bindings, and the aws-auth configmap, routed through SNS or EventBridge so you catch the next incident in minutes instead of during next quarter's audit.
 
-If you want to drill this kind of scenario until the answer comes out clean under pressure, head to the DevOps Interview Cloud channel on YouTube for daily thirty-second interview drills, and check devopsinterview dot cloud for the full write-up on this one.]]></description>
+If you want to drill this kind of scenario until the answer comes out clean under pressure, head to the DevOps Interview Cloud channel on YouTube for daily thirty-second interview drills, and check devopsinterview dot cloud for the full write-up on this one.
+
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/episode_20260916.mp3" length="9313009" type="audio/mpeg"/>
       <itunes:duration>00:09:42</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -170,8 +173,8 @@ Pricing gotcha: endpoint hours per AZ plus data processed means centralized insp
 
 Keywords: AWS Network Firewall interview questions, TLS SNI egress filtering, centralized inspection VPC, cloud security engineer interview, data exfiltration AWS
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud
-▶ Daily 30-second interview drills: DevOps Interview Cloud on YouTube
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud
 
 Transcript
 
@@ -219,8 +222,8 @@ Why interviewers use this question to separate engineers who've read the docs fr
 
 Keywords: CoreDNS tuning, Kubernetes DNS ndots, negative caching NXDOMAIN, CoreDNS cache plugin, Kubernetes networking interview
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud
-▶ Daily 30-second interview drills: DevOps Interview Cloud on YouTube
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud
 
 Transcript
 
@@ -270,8 +273,8 @@ The clean split that actually works: HPA on queue depth (custom metric), VPA man
 
 Keywords: VPA vs HPA Kubernetes, vertical pod autoscaler stateful workloads, autoscaler SRE interview, HPA VPA conflict, Kubernetes StatefulSet autoscaling
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud
-▶ Daily 30-second interview drills: DevOps Interview Cloud on YouTube
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud
 
 Transcript
 
@@ -329,7 +332,8 @@ Quick recap. For stateful workloads, your default should be VPA in off mode to g
       <pubDate>Wed, 15 Jul 2026 11:33:34 +0000</pubDate>
       <description><![CDATA[Learn how to write a Kubernetes scheduler extender webhook that restricts GPU pods to nodes with NVLink interconnects. This episode covers the extender contract, KubeSchedulerConfiguration registration, filter and prioritize endpoints, and the latency tradeoffs interviewers probe in senior SRE and platform engineering interviews.
 
-Full interview prep guides and scenario walkthroughs: DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/episode_20260715.mp3" length="9223148" type="audio/mpeg"/>
       <itunes:duration>00:09:36</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -365,7 +369,8 @@ Mental model:
 
 Intent → Store → Observe → Reconcile
 
-Full interview prep guides and scenario walkthroughs: DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260712_1000776424075.m4a" length="52416603" type="audio/x-m4a"/>
       <itunes:duration>00:54:01</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -376,7 +381,8 @@ Full interview prep guides and scenario walkthroughs: DevOpsInterview.Cloud]]></
       <pubDate>Wed, 08 Jul 2026 11:32:45 +0000</pubDate>
       <description><![CDATA[Most engineers assume Karpenter is always the right answer for Kubernetes node autoscaling, but at 500 nodes the tradeoffs around ASG lock-in, provisioner complexity, and migration risk get serious. This episode breaks down when to keep Cluster Autoscaler, when Karpenter wins, and how to articulate both sides clearly in a senior DevOps or SRE interview. Covers real configuration details, scaling latency numbers, and common wrong answers interviewers flag.
 
-Full interview prep guides and scenario walkthroughs: DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/episode_20260708.mp3" length="10181528" type="audio/mpeg"/>
       <itunes:duration>00:10:36</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -388,7 +394,8 @@ Full interview prep guides and scenario walkthroughs: DevOpsInterview.Cloud]]></
       <pubDate>Sun, 05 Jul 2026 03:07:46 +0000</pubDate>
       <description><![CDATA[A Java service keeps getting OOMKilled in Kubernetes even though memory requests look fine on paper. This episode explains why JVM heap defaults ignore container limits, how to set maximum heap size correctly, and what interviewers expect when they probe your understanding of Java memory in containerized environments. Covers Xmx flags, UseContainerSupport, native memory overhead, and the tradeoffs between requests and limits.
 
-Full interview prep guides and scenario walkthroughs: DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/episode_20260704.mp3" length="10354563" type="audio/mpeg"/>
       <itunes:duration>00:10:47</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -410,7 +417,8 @@ Why Pod Disruption Budgets and gracefulTerminationPeriod are non-negotiable for 
 
 Keywords: Karpenter Spot interruption handling, Spot instance fallback on-demand, NodePool capacity type configuration, Kubernetes batch workload cost optimization, Spot 2-minute warning drain
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260704_1000775440641.m4a" length="32852293" type="audio/x-m4a"/>
       <itunes:duration>00:33:51</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -431,7 +439,8 @@ Stitching observability signals into a single canary decision: pass, fail, or in
 
 Keywords: canary deployment Flink, automated canary analysis SRE, Prometheus Loki Pyroscope, streaming app observability, DevOps interview questions
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260704_1000775439911.m4a" length="17941816" type="audio/x-m4a"/>
       <itunes:duration>00:18:29</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -452,7 +461,8 @@ Sizing ruler and alertmanager storage separately so they don't contend with bloc
 
 Keywords: Grafana Mimir S3 storage, Mimir tiered storage config, Mimir compactor tuning, metrics storage at scale, Mimir blocks_storage
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260704_1000775412233.m4a" length="13199695" type="audio/x-m4a"/>
       <itunes:duration>00:13:36</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -473,7 +483,8 @@ Common gotchas: partial zone failures, dependency blame, and how to frame mitiga
 
 Keywords: SLO error budget burn rate, Azure availability zone outage, SRE interview questions, error budget calculation, 99.99 SLO math
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260624_1000773973189.m4a" length="10661916" type="audio/x-m4a"/>
       <itunes:duration>00:10:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -494,7 +505,8 @@ Common interview gotchas around shared responsibility, audit logging with Cloud 
 
 Keywords: PCI-DSS GCP architecture, Confidential VMs interview, Cloud External Key Manager, Binary Authorization Cloud Run, serverless payments compliance
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260623_1000773832504.m4a" length="17841529" type="audio/x-m4a"/>
       <itunes:duration>00:18:23</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -515,7 +527,8 @@ Common CDK gotchas: bootstrap trust policies, asset S3 bucket permissions, and c
 
 Keywords: cross-account EKS CDK, AWS Transit Gateway EKS, VPC peering Kubernetes, multi-account EKS architecture, AWS CDK EKS interview
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260623_1000773831541.m4a" length="13367308" type="audio/x-m4a"/>
       <itunes:duration>00:13:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -536,7 +549,8 @@ Trade-offs between ADOT, X-Ray native SDK, and a third-party collector like the 
 
 Keywords: OpenTelemetry Lambda tracing, CloudWatch Logs Insights trace correlation, ADOT Step Functions, serverless observability interview questions
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260621_1000773601997.m4a" length="17956026" type="audio/x-m4a"/>
       <itunes:duration>00:18:30</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -557,7 +571,8 @@ How to validate microstate integrity with terraform state list and targeted plan
 
 Keywords: terraform state splitting, terraform state rm, moved blocks terraform, monorepo to microstate migration, terraform refactor interview
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260621_1000773575716.m4a" length="19519774" type="audio/x-m4a"/>
       <itunes:duration>00:20:06</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -578,7 +593,8 @@ How to structure the CI orchestration layer (GitHub Actions, Buildkite, or Tekto
 
 Keywords: monorepo CI pipeline, Bazel remote caching, selective testing microservices, CI at scale DevOps interview, platform engineering build systems
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260620_1000773522225.m4a" length="19700769" type="audio/x-m4a"/>
       <itunes:duration>00:20:18</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -599,7 +615,8 @@ Common gotchas: condition syntax errors, propagation delays, and principal vs. s
 
 Keywords: Azure RBAC Pulumi, dynamic role assignments Azure, Pulumi YAML infrastructure, Azure ABAC tag conditions, custom RBAC roles interview
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260620_1000773521828.m4a" length="17155783" type="audio/x-m4a"/>
       <itunes:duration>00:17:40</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -620,7 +637,8 @@ Trade-offs between dropping labels at scrape time versus aggregating at query ti
 
 Keywords: Prometheus cardinality, Istio metrics, relabel_configs, recording rules, TSDB series limit
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260617_1000773120608.m4a" length="21686299" type="audio/x-m4a"/>
       <itunes:duration>00:22:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -641,7 +659,8 @@ Common gotchas: Terraform plan JSON output format, conftest namespace mismatches
 
 Keywords: Conftest Argo CD policy, OPA Terraform GitOps, block public S3 bucket IaC, GitOps security controls, Rego policy Terraform plan
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260617_1000773118681.m4a" length="17619233" type="audio/x-m4a"/>
       <itunes:duration>00:18:09</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -662,7 +681,8 @@ Common failure modes: implicit dependencies, missing mock_outputs, and run-all o
 
 Keywords: Terragrunt dependency graph, Terragrunt at scale, OCI module registry, circular dependencies Terraform, platform engineering IaC
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260617_1000773063401.m4a" length="18764208" type="audio/x-m4a"/>
       <itunes:duration>00:19:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -683,7 +703,8 @@ How to scope a ClusterSecretStore safely across namespaces without over-permissi
 
 Keywords: External Secrets Operator, HashiCorp Vault Kubernetes integration, dynamic secrets management, Vault sidecar alternative, Kubernetes secrets sync
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260617_1000773060914.m4a" length="16267788" type="audio/x-m4a"/>
       <itunes:duration>00:16:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -704,7 +725,8 @@ When to escalate from a workaround to a structural fix — separate agents, dedi
 
 Keywords: Jenkins parallel jobs deadlock, Helm chart deployment lock, jstack thread dump Jenkins, mutex lock CI/CD pipeline, Jenkins pipeline concurrency
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260616_1000772955763.m4a" length="14992819" type="audio/x-m4a"/>
       <itunes:duration>00:15:26</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -725,7 +747,8 @@ How to scope remediation safely — alerting vs. hard auto-rollback and when eac
 
 Keywords: CloudFormation drift detection, AWS Config auto-remediation, Lambda CloudFormation remediation, IaC drift enforcement, AWS Config rules interview
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260616_1000772955371.m4a" length="17165630" type="audio/x-m4a"/>
       <itunes:duration>00:17:41</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -746,7 +769,8 @@ Cost monitoring with AWS Cost Explorer tags scoped to replication vs. applicatio
 
 Keywords: DynamoDB Global Tables cost optimization, multi-region Active-Active AWS, DynamoDB replication costs, AWS data transfer cost reduction
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260615_1000772803503.m4a" length="23895287" type="audio/x-m4a"/>
       <itunes:duration>00:24:37</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -767,7 +791,8 @@ Exponential backoff and retry tuning via the AWS provider's max_retries setting
 
 Keywords: terraform apply timeout, AWS IAM role throttling, terraform parallelism, terraform at scale, IAM API rate limits
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260614_1000772642206.m4a" length="21651939" type="audio/x-m4a"/>
       <itunes:duration>00:22:18</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -788,7 +813,8 @@ Common failure modes: runner re-use contamination, Docker-in-Docker socket confl
 
 Keywords: GitHub Actions self-hosted runners, actions-runner-controller Kubernetes, scaling CI pipelines, GitHub larger runners, ARC autoscaling
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260614_1000772641505.m4a" length="23733631" type="audio/x-m4a"/>
       <itunes:duration>00:24:27</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -809,7 +835,8 @@ Common audit failures — weak cipher negotiation, unvalidated node images — a
 
 Keywords: FIPS 140-3 EKS, Bottlerocket FIPS compliance, AWS KMS CloudHSM, EKS security hardening, FIPS validated Kubernetes
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260613_1000772531908.m4a" length="15541877" type="audio/x-m4a"/>
       <itunes:duration>00:16:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -830,7 +857,8 @@ Where Lookout for Metrics fits alongside existing tools like PagerDuty, OpsGenie
 
 Keywords: alert fatigue DevOps, AWS Lookout for Metrics, ML anomaly detection AWS, Slack alerting pipeline, SRE on-call interview questions
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260613_1000772524154.m4a" length="16915858" type="audio/x-m4a"/>
       <itunes:duration>00:17:25</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -851,7 +879,8 @@ Common gotchas: why a role with no findings isn't necessarily safe, and how SCPs
 
 Keywords: cross-account IAM roles, AWS IAM Access Analyzer, Policy Sentry, least privilege IAM, cloud security interview questions
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260612_1000772366288.m4a" length="18745408" type="audio/x-m4a"/>
       <itunes:duration>00:19:19</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -872,7 +901,8 @@ FinOps tagging strategy for GenAI apps — without clean cost allocation tags, y
 
 Keywords: FinOps cloud cost forecasting, AWS Cost Explorer API, Prophet ML forecasting, generative AI cloud spend, SageMaker cost optimization
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260610_1000772028947.m4a" length="14120848" type="audio/x-m4a"/>
       <itunes:duration>00:14:33</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -893,7 +923,8 @@ Common gotchas: hooks that only run locally, bypassing with --no-verify, and enf
 
 Keywords: secret scanning CI/CD, Gitleaks pre-commit hook, prevent AWS keys GitHub, DevOps security interview, credentials leaking git
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260608_1000771676230.m4a" length="27234488" type="audio/x-m4a"/>
       <itunes:duration>00:28:03</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -914,7 +945,8 @@ Common gotchas: log format versions, partition projection in Athena, and Detecti
 
 Keywords: VPC flow logs anomaly detection, Amazon Detective interview, Athena ML queries AWS, cloud security monitoring interview, AWS network threat detection
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260608_1000771674846.m4a" length="12567728" type="audio/x-m4a"/>
       <itunes:duration>00:12:57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -935,7 +967,8 @@ Senior gotcha: labels control scheduling preference, taints enforce it — you n
 
 Keywords: Karpenter NodePool weights, multi-team Kubernetes cluster, Karpenter GPU NodePool, Karpenter spot instances, Kubernetes taint isolation
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260606_1000771415448.m4a" length="37836600" type="audio/x-m4a"/>
       <itunes:duration>00:38:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -955,7 +988,8 @@ How nodeClassRef wires a NodePool to a NodeClass — and why one NodeClass can b
 
 Keywords: Karpenter EC2NodeClass, Karpenter NodePool vs NodeClass, Karpenter AMI selection, Karpenter private subnets, Kubernetes node provisioning security
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260605_1000771320187.m4a" length="35709627" type="audio/x-m4a"/>
       <itunes:duration>00:36:47</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -975,7 +1009,8 @@ Why consolidation, drift, and expiration are all forms of the same primitive: Ka
 
 Keywords: Karpenter consolidation, Karpenter drift detection, node expiration TTL, Kubernetes node lifecycle, Karpenter NodePool disruption
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20260228_1000752070302.m4a" length="24653149" type="audio/x-m4a"/>
       <itunes:duration>00:25:24</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -996,7 +1031,8 @@ Common gotchas: persistent volume claims, connection string management with Key 
 
 Keywords: Azure Container Apps migration, SQL Server Always On failover, zero downtime .NET containerization, stateful app Azure Kubernetes migration, platform engineering interview
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20250918_1000727314901.m4a" length="16258029" type="audio/x-m4a"/>
       <itunes:duration>00:16:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -1017,7 +1053,8 @@ Common gotchas: overlapping RBAC rules, controller memory pressure, and misconfi
 
 Keywords: Argo CD multi-tenancy, Argo CD SSO OIDC, Argo CD cluster sharding, AppProject namespace isolation, GitOps platform engineering
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20250910_1000725856517.m4a" length="18123224" type="audio/x-m4a"/>
       <itunes:duration>00:18:40</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -1038,7 +1075,8 @@ Common gotchas: policy ordering, admission webhook conflicts, and audit vs enfor
 
 Keywords: Kyverno mutation policy, Pod Security Admission NET_RAW, Kubernetes pod security, PSA legacy workloads, Kyverno securityContext
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20250909_1000725673366.m4a" length="13286863" type="audio/x-m4a"/>
       <itunes:duration>00:13:41</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -1059,7 +1097,8 @@ Which option AWS recommends for high-throughput workloads and why that answer de
 
 Keywords: Java Lambda cold start, SnapStart vs provisioned concurrency, GraalVM native Lambda, AWS Lambda 50K RPS, Lambda performance tuning
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20250901_1000725480511.m4a" length="19872472" type="audio/x-m4a"/>
       <itunes:duration>00:20:28</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -1080,7 +1119,8 @@ How to audit and iterate on allow-lists without disabling your security profile 
 
 Keywords: Kata Containers debugging, eBPF security profiles, container runtime errors, Seccomp troubleshooting, SRE interview prep
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20250826_1000725480309.m4a" length="12772778" type="audio/x-m4a"/>
       <itunes:duration>00:13:09</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -1101,7 +1141,8 @@ When to combine S3 Object Lambda with Macie for automated PII detection before w
 
 Keywords: S3 Object Lambda interview, redact PII AWS, AWS data privacy without ETL, S3 access point Lambda transform
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20250825_1000725480454.m4a" length="16277511" type="audio/x-m4a"/>
       <itunes:duration>00:16:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -1122,7 +1163,8 @@ When to escalate to AWS Support with the right data already gathered
 
 Keywords: AWS Global Accelerator troubleshooting, Direct Connect latency, VPC Flow Logs analysis, inter-region latency AWS, BGP misconfiguration AWS
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20250825_1000725480452.m4a" length="15340187" type="audio/x-m4a"/>
       <itunes:duration>00:15:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -1143,7 +1185,8 @@ Common gotchas: Gatekeeper constraint template scope, Arc-enabled Kubernetes age
 
 Keywords: AKS zero-trust, Azure Arc Kubernetes, OPA Gatekeeper interview, on-prem to AKS security, Azure private endpoint AKS
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20250825_1000725480427.m4a" length="10184275" type="audio/x-m4a"/>
       <itunes:duration>00:10:29</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -1164,7 +1207,8 @@ Common interview gotchas: algorithm maturity trade-offs, latency impact of large
 
 Keywords: post-quantum encryption GCP, Kyber Dilithium TLS, quantum-resistant key rotation, GCP inter-region security, Cloud KMS post-quantum
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20250822_1000725480400.m4a" length="17655319" type="audio/x-m4a"/>
       <itunes:duration>00:18:11</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -1184,7 +1228,8 @@ Trade-offs between consistency and availability when both clouds are simultaneou
 
 Keywords: multi-cloud video pipeline interview, AWS Elemental MediaLive design, active-active architecture, sub-100ms latency system design, cloud video streaming SRE
 
-🎧 Listen, then go deeper — DevOps & Cloud interview-prep ebooks at DevOpsInterview.Cloud]]></description>
+Free: 8 DevOps interview questions with worked answers (PDF): https://devopsinterview.cloud/?utm_source=podcast&utm_medium=podcast&utm_campaign=shownotes#free-sample
+Daily 30-second interview drills on YouTube: https://www.youtube.com/@DevOpsInterviewCloud]]></description>
       <enclosure url="https://devopsinterviewcloud.github.io/podcast-feed/audio/ep_20250821_1000725480453.m4a" length="25526926" type="audio/x-m4a"/>
       <itunes:duration>00:26:18</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
